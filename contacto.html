@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/img/logo-glucoscan.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/efectos.css">
+    <link rel="stylesheet" href="css/entrada.css">
+    <title>Contacto | GLUCOSCAN</title>
+</head>
+
+<body>
+
+    <header class="header" id="inicio">
+        <a class="brand" href="index.html#inicio">
+            <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+            <span>GLUCOSCAN</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav class="navigation">
+            <a href="index.html">Inicio</a>
+            <a href="conocenos.html">Conócenos</a>
+            <a href="diabetes.html">Diabetes</a>
+            <a href="contacto.html">Contactos</a>
+            <a class="btn btn-reservar" href="reservar.html"><i
+                    class="fa-solid fa-calendar-days calendar-icon"></i>Reservar</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contacto">
+
+            <div class="contacto-info">
+                <h1>
+                    Respondemos tus
+                    <span>DUDAS</span>
+                </h1>
+                <div class="dato-contacto">
+                    <h3>
+                        <span class="icono">✉</span>
+                        Email
+                    </h3>
+                    <p>contacto@glucoscan.com</p>
+                </div>
+                <div class="dato-contacto">
+                    <h3>
+                        <span class="icono">☎</span>
+                        Teléfono
+                    </h3>
+                    <p>+51 (01) 123-4567</p>
+                </div>
+                <div class="dato-contacto">
+                    <h3>
+                        <span class="icono">◷</span>
+                        Horario de respuesta
+                    </h3>
+                    <p>
+                        Lunes a Viernes<br>
+                        08:00 a.m. - 06:00 p.m.
+                    </p>
+                </div>
+            </div>
+
+            <div class="formulario-contenedor" id="formulario">
+                <h2>Escríbenos</h2>
+                <p class="descripcion">
+                    ¿Tienes alguna consulta sobre el proyecto GLUCOSCAN?
+                    Completa el formulario y nos pondremos en contacto
+                    contigo a la brevedad.
+                </p>
+                <form id="formContacto">
+                    <div class="campos-dobles">
+                        <div class="campo">
+                            <label for="nombres">Nombres</label>
+                            <input type="text" id="nombres" name="nombres" placeholder="Escriba su nombre" required>
+                        </div>
+                        <div class="campo">
+                            <label for="apellidos">Apellidos</label>
+                            <input type="text" id="apellidos" name="apellidos" placeholder="Escriba su apellido"
+                                required>
+                        </div>
+                        <div class="campo">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+51 999 999 999"
+                                pattern="[0-9+\s()-]{7,20}" required>
+                        </div>
+                        <div class="campo">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                        </div>
+                    </div>
+                    <div class="campo campo-mensaje">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Escriba su mensaje" rows="4"
+                            required></textarea>
+                    </div>
+                    <div class="confirmacion">
+                        <input type="checkbox" id="confirmar" name="confirmar" required>
+                        <label for="confirmar">
+                            Confirmo que uso datos de ejemplo y entiendo
+                            que no se enviará el mensaje.
+                        </label>
+                    </div>
+                    <div class="botones">
+                        <button type="submit" class="btn-probar">
+                            Probar formulario
+                        </button>
+                        <button type="reset" class="btn-limpiar">
+                            Limpiar
+                        </button>
+                    </div>
+
+                    <p id="respuesta" class="respuesta" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer" id="contactos">
+        <div class="footer-content">
+            <div class="footer-column footer-brand">
+                <div class="footer-logo">
+                    <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+                    <h3>GLUCOSCAN</h3>
+                </div>
+                <p>Proyecto académico de Taller de Programación Web.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Navegación</h3>
+                <a href="conocenos.html">Conócenos</a>
+                <a href="diabetes.html">Sección Diabetes</a>
+                <a href="reservar.html">Reservar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </div>
+            <div class="footer-column medical-info">
+                <h3>Información Médica</h3>
+                <p>El contenido de este sitio web es educativo e informativo. No sustituye la consulta médica profesional, diagnóstico o tratamiento.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <a href="mailto:contacto@glucoscan.com">✉ contacto@glucoscan.com</a>
+                <a href="contacto.html">☎ +51 (01) 123-4567</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 GLUCOSCAN. Todos los derechos reservados.</div>
+    </footer>
+
+    <div id="modalExito" class="modal-exito">
+    <div class="modal-contenido">
+        <h3>¡Enviado con éxito!</h3>
+        <p>Esto es una simulación: tu mensaje no se envió ni se guardó. Estos son los datos que ingresaste:</p> <!-- Aquí se mostrarán el teléfono y correo ingresados -->
+        <div id="datosContactoModal" class="resumen-contacto"></div>
+        <button id="cerrarModal" class="btn">Aceptar</button>
+    </div>
+</div>
+</body>
+<script src="js/script.js"></script>
+<script src="js/efectos.js"></script>
+<script src="js/entrada.js"></script>
+
+</html>

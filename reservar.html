@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/img/logo-glucoscan.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/efectos.css">
+    <link rel="stylesheet" href="css/entrada.css">
+    <title>Reservar Cita | GLUCOSCAN</title>
+</head>
+
+<body>
+    <header class="header" id="inicio">
+        <a class="brand" href="index.html#inicio">
+            <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+            <span>GLUCOSCAN</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav class="navigation">
+            <a href="index.html">Inicio</a>
+            <a href="conocenos.html">Conócenos</a>
+            <a href="diabetes.html">Diabetes</a>
+            <a href="contacto.html">Contactos</a>
+            <a class="btn btn-reservar" href="reservar.html"><i
+                    class="fa-solid fa-calendar-days calendar-icon"></i>Reservar</a>
+        </nav>
+    </header>
+
+    <main class="reservar">
+        <div class="reservar-contenido">
+            <h1>RESERVAR CITA</h1>
+            <p class="descripcion">
+                Explora la experiencia digital para solicitar una atención médica rápida, efícaz y al momento.
+            </p>
+            <section class="formulario-contenedor">
+                <div class="nota-importante">
+                    <p>
+                        <strong>Nota importante:</strong> este formulario es solo una
+                        demostración académica. No reserva una cita real ni cuenta con
+                        un sistema que procese solicitudes. No ingreses información
+                        personal verdadera.
+                    </p>
+                </div>
+                <form action="#" method="get">
+                    <fieldset>
+                        <legend>Datos de ejemplo</legend>
+                        <div class="form-grid">
+                            <div class="campo">
+                                <label for="documento">Tipo de documento</label>
+                                <select id="documento" name="documento">
+                                    <option value="DNI">DNI</option>
+                                    <option value="CE">Carnet de extranjería</option>
+                                    <option value="Pasaporte">Pasaporte</option>
+                                </select>
+                            </div>
+                            <div class="campo">
+                                <label for="numero">Número de documento de ejemplo</label>
+                                <input type="text" id="numero" name="numero" placeholder="Solo para probar" required>
+                            </div>
+                            <div class="campo">
+                                <label for="nombre">Nombres y apellidos</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Nombre de prueba" required>
+                            </div>
+                            <div class="campo">
+                                <label for="fecha">Fecha de nacimiento</label>
+                                <input type="date" id="fecha" name="fecha" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Motivo de la solicitud</legend>
+                        <div class="opciones">
+                            <label>
+                                <input type="radio" name="motivo" value="evaluacion" checked>
+                                Deseo una evaluación preventiva
+                            </label>
+                            <label>
+                                <input type="radio" name="motivo" value="seguimiento">
+                                Tengo diagnóstico y deseo seguimiento
+                            </label>
+                        </div>
+                        <div class="form-grid">
+                            <div class="campo">
+                                <label for="especialidad">Especialidad de interés</label>
+                                <select id="especialidad" name="especialidad">
+                                    <option value="Endocrinología">Endocrinología</option>
+                                    <option value="Medicina general">Medicina general</option>
+                                    <option value="Nutrición">Nutrición</option>
+                                </select>
+                            </div>
+                            <div class="campo">
+                                <label for="comentario">Comentario (opcional)</label>
+                                <textarea id="comentario" name="comentario"
+                                    placeholder="No incluyas información médica real"></textarea>
+                            </div>
+                        </div>
+                    </fieldset>
+                    <label class="confirmacion">
+                        <input type="checkbox" name="confirmacion" required>
+                        Confirmo que estoy usando datos ficticios para probar el formulario.
+                    </label>
+
+                    <div class="botones">
+                        <button type="button" class="btn-probar">
+                            Probar formulario
+                        </button>
+                        <button type="reset" class="btn-limpiar">
+                            Limpiar
+                        </button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contactos">
+        <div class="footer-content">
+            <div class="footer-column footer-brand">
+                <div class="footer-logo">
+                    <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+                    <h3>GLUCOSCAN</h3>
+                </div>
+                <p>Proyecto académico de Taller de Programación Web.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Navegación</h3>
+                <a href="conocenos.html">Conócenos</a>
+                <a href="diabetes.html">Sección Diabetes</a>
+                <a href="reservar.html">Reservar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </div>
+            <div class="footer-column medical-info">
+                <h3>Información Médica</h3>
+                <p>El contenido de este sitio web es educativo e informativo. No sustituye la consulta médica profesional, diagnóstico o tratamiento.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <a href="mailto:contacto@glucoscan.com">✉ contacto@glucoscan.com</a>
+                <a href="contacto.html">☎ +51 (01) 123-4567</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 GLUCOSCAN. Todos los derechos reservados.</div>
+    </footer>
+    <!-- ==========================================
+         VENTANA EMERGENTE DE RESERVA (MODAL)
+         ========================================== -->
+    <div id="modalReserva" class="modal-overlay" style="display: none;">
+        <div class="modal-contenido">
+            <span id="cerrarModal" class="cerrar-btn">&times;</span>
+            <div class="modal-icono">✅</div>
+            <h2>¡Reserva Generada!</h2>
+            <p>Tu cita en <strong>GLUCOSCAN</strong> ha sido registrada con éxito.</p>
+    
+            <div id="resumenDatos" class="detalle-reserva">
+                <!-- Aquí JavaScript insertará automáticamente todos los datos del formulario -->
+            </div>
+    
+            <button id="btnAceptarModal" type="button" class="btn-modal-aceptar">Aceptar y Cerrar</button>
+        </div>
+    </div>
+    
+    <!-- Lógica automática para capturar cualquier campo de tu formulario -->
+    </body>
+<script src="js/script.js"></script>
+<script src="js/efectos.js"></script>
+<script src="js/entrada.js"></script>
+
+</html>

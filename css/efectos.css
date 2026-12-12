@@ -1,0 +1,327 @@
+/* ===== EFECTOS INTERACTIVOS (aparición, paralaje, 3D, progreso) ===== */
+
+/* Barra de progreso de lectura */
+.barra-progreso {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 100%;
+    z-index: 1100;
+    background: linear-gradient(90deg, #0f766e, #5ec4b6);
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+/* Aparición al hacer scroll (solo si JS está activo) */
+.js-efectos .reveal {
+    opacity: 0;
+    translate: 0 40px;
+    transition: opacity 0.7s ease, translate 0.7s ease, transform 0.2s ease;
+}
+
+.js-efectos .reveal.visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+/* Paralaje: la imagen se mueve más lento que el scroll */
+[data-parallax] {
+    will-change: transform;
+    transform: translate3d(0, var(--py, 0px), 0) scale(var(--escala, 1));
+}
+
+.banner-imagen-fondo img[data-parallax],
+.banner-imagen-fondo video[data-parallax] {
+    --escala: 1.25;
+}
+
+/* Tarjetas con inclinación 3D */
+.tilt-3d {
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.tilt-3d.inclinada {
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* Respeta a quien prefiere menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+    .js-efectos .reveal {
+        opacity: 1;
+        translate: none;
+        transition: none;
+    }
+
+    [data-parallax] {
+        transform: none;
+    }
+
+    .barra-progreso {
+        display: none;
+    }
+}
+
+/* ===== TARJETAS QUE SE VOLTEAN (FLIP 3D) ===== */
+.flip-titulo {
+    margin: 50px 0 6px;
+    font-size: clamp(22px, 3vw, 30px);
+    color: #0b3e49;
+}
+
+.flip-ayuda {
+    margin-bottom: 25px;
+    color: #4a5568;
+    font-size: 16px;
+}
+
+.flip-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.flip-card {
+    perspective: 1000px;
+    height: 300px;
+    cursor: pointer;
+    outline: none;
+}
+
+.flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+}
+
+.flip-card:focus-visible {
+    outline: 3px solid var(--button);
+    outline-offset: 4px;
+    border-radius: 22px;
+}
+
+.flip-card:focus .flip-inner,
+.flip-card.volteada .flip-inner {
+    transform: rotateY(180deg);
+}
+
+@media (hover: hover) {
+    .flip-card:hover .flip-inner {
+        transform: rotateY(180deg);
+    }
+}
+
+.flip-cara {
+    position: absolute;
+    inset: 0;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 20px;
+    text-align: center;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.flip-frente {
+    background: #ffffff;
+    border: 2px solid var(--card-teal);
+}
+
+.flip-frente i {
+    font-size: 54px;
+    color: var(--button);
+}
+
+.flip-frente h4,
+.flip-dorso h4 {
+    font-size: 26px;
+    color: var(--title);
+}
+
+.flip-frente p {
+    color: #4a5568;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.flip-dorso {
+    background: linear-gradient(145deg, var(--button), var(--title-alt));
+    transform: rotateY(180deg);
+}
+
+.flip-dorso h4,
+.flip-dorso p {
+    color: #ffffff;
+}
+
+.flip-dorso p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* ===== MODELO 3D ===== */
+.glucometro-3d {
+    padding: clamp(45px, 6vw, 70px) 5%;
+    background: #ffffff;
+    text-align: center;
+}
+
+.glucometro-contenido {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.glucometro-3d h2 {
+    margin-bottom: 14px;
+    font-size: clamp(28px, 4vw, 45px);
+    color: #0b3e49;
+}
+
+.glucometro-3d .subtitulo {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #4a5568;
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.5;
+}
+
+.modelo-caja {
+    border-radius: 25px;
+    background: radial-gradient(circle at 50% 35%, #ffffff, var(--card-teal));
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+model-viewer {
+    display: block;
+    width: 100%;
+    height: clamp(380px, 60vw, 560px);
+    --poster-color: transparent;
+}
+
+.hotspot {
+    display: block;
+    width: 22px;
+    height: 22px;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    background: var(--button);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    position: relative;
+}
+
+.hotspot-texto {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #ffffff;
+    color: var(--title);
+    font-size: 14px;
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s;
+}
+
+.hotspot:hover .hotspot-texto,
+.hotspot:focus .hotspot-texto {
+    opacity: 1;
+}
+
+.modelo-aviso {
+    padding: 14px 18px;
+    background: #fff8e1;
+    color: #5f4b00;
+    font-size: 15px;
+}
+
+.modelo-nota {
+    margin-top: 14px;
+}
+
+@media (max-width: 800px) {
+    .flip-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+    }
+}
+
+/* ===== VIDEOS DE FONDO (portada y banner de Diabetes) ===== */
+.banner-imagen-fondo .video-fondo {
+    z-index: 0;
+}
+
+/* ===== PORTADA: video con el texto "Lucha con la diabetes" ===== */
+/* El texto del video queda en la parte alta; el contenido de la página va abajo. */
+.hero {
+    align-items: end;
+    min-height: clamp(560px, calc(100vh - 95px), 820px);
+    padding-bottom: clamp(36px, 5vw, 56px);
+}
+
+.hero-video {
+    object-position: 50% 85%;
+}
+
+.hero.con-video {
+    background: #f4f1ea;
+}
+
+.hero.con-video .hero-capa {
+    background: linear-gradient(to top, rgba(244, 241, 234, 0.97) 0%, rgba(244, 241, 234, 0.88) 32%, rgba(244, 241, 234, 0) 64%);
+}
+
+.hero.con-video .hero-content {
+    max-width: 640px;
+}
+
+.hero.con-video h1 {
+    color: var(--title);
+    font-size: clamp(26px, 3.2vw, 40px);
+    margin-bottom: 14px;
+    text-shadow: none;
+}
+
+.hero.con-video p {
+    color: #2d3748;
+    margin-bottom: 22px;
+    text-shadow: none;
+}
+
+/* Celular: el video ocupa una franja arriba (para que el texto del video quepa) y el contenido va debajo */
+@media (max-width: 800px) {
+    .hero {
+        align-items: start;
+        padding-top: 450px;
+        min-height: 0;
+    }
+
+    .hero-fondo {
+        bottom: auto;
+        height: 430px;
+    }
+
+    .hero-video {
+        object-position: 50% 50%;
+    }
+
+    .hero.con-video .hero-capa {
+        display: none;
+    }
+}
+

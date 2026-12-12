@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/img/logo-glucoscan.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/efectos.css">
+    <link rel="stylesheet" href="css/entrada.css">
+    <title>Inicio | GLUCOSCAN</title>
+</head>
+
+<body>
+    <header class="header" id="inicio">
+        <a class="brand" href="index.html">
+            <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+            <span>GLUCOSCAN</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav class="navigation">
+            <a href="index.html">Inicio</a>
+            <a href="conocenos.html">Conócenos</a>
+            <a href="diabetes.html">Diabetes</a>
+            <a href="contacto.html">Contactos</a>
+            <a class="btn btn-reservar" href="reservar.html"><i
+                    class="fa-solid fa-calendar-days calendar-icon"></i>Reservar</a>
+        </nav>
+    </header>
+    <main>
+
+        <section class="hero">
+            <div class="hero-fondo" aria-hidden="true">
+                <video class="video-fondo hero-video" autoplay muted loop playsinline preload="auto">
+                    <source src="assets/video/hero-prevencion.mp4" type="video/mp4">
+                </video>
+                <div class="hero-capa"></div>
+            </div>
+            <div class="hero-content">
+                <h1>Aprende a prevenir y<br> controlar la diabetes</h1>
+                <p>Encuentra información confiable, recomendaciones de salud y recursos educativos para mejorar tu
+                    calidad de vida.</p>
+                <a href="#informacion" class="btn">Explora información <span>→</span></a>
+            </div>
+        </section>
+
+        <section class="information" id="informacion">
+            <h2>Un espacio donde encontrarás</h2>
+            <div class="info-cards">
+                <article class="info-card">
+                    <div class="line-icon document-icon" aria-hidden="true">☑︎</div>
+                    <div>
+                        <h3>Información confiable</h3>
+                        <p>Artículos, guías y recursos avalados por expertos.</p>
+                    </div>
+                </article>
+                <article class="info-card">
+                    <div class="line-icon" aria-hidden="true">☤</div>
+                    <div>
+                        <h3>Hábitos saludables</h3>
+                        <p>Consejos prácticos de alimentación y actividad física.</p>
+                    </div>
+                </article>
+                <article class="info-card">
+                    <div class="line-icon " aria-hidden="true">⛨</div>
+                    <div>
+                        <h3>Prevención y control</h3>
+                        <p>Herramientas para reducir riesgos y mejorar tu calidad de vida.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="diabetes" id="diabetes">
+            <div class="diabetes-image">
+                <img src="assets/img/diabetes-info.jpg" alt="Manzanas, glucómetro y elementos para medir la glucosa">
+            </div>
+            <div class="diabetes-content">
+                <h2>¿Qué es la diabetes?</h2>
+                <p>La diabetes es una enfermedad crónica que afecta la manera en que el cuerpo procesa la glucosa en la sangre. Con información, hábitos saludables y un buen seguimiento, es posible prevenir complicaciones y llevar una vida plena.</p>
+                <a href="diabetes.html#que-es" class="btn">Leer más <span>→</span></a>
+            </div>
+        </section>
+
+        <section class="call-to-action">
+            <div class="cta-content">
+                <h2>¿Listo para cuidar tu<br> salud y prevenir a<br> tiempo?</h2>
+                <p>Agenda una cita o ponte en contacto con nuestro equipo para recibir orientación personalizada.</p>
+                <div class="cta-buttons">
+                    <a href="reservar.html" class="btn">Agendar cita</a>
+                    <a href="contacto.html" class="btn btn-light">Contacto</a>
+                </div>
+            </div>
+            <div class="cta-image">
+                <img src="assets/img/consulta-medica.jpg" alt="Profesional de salud orientando a un paciente">
+            </div>
+        </section>
+
+        <section class="about" id="conocenos">
+            <h2>GLUCOSCAN</h2>
+            <p>Es un proyecto del curso Taller de Programación Web. El prototipo
+                organiza información básica sobre la diabetes y muestra una interfaz de ejemplo para solicitar una cita.
+            </p>
+            <div class="telefono" role="img" aria-label="GLUCOSCAN visto desde un celular: la página se desplaza sola de arriba hacia abajo">
+                <div class="telefono-marco">
+                    <span class="telefono-isla" aria-hidden="true"></span>
+                    <div class="telefono-caja">
+                        <iframe class="telefono-pantalla" src="index.html?vista=movil" title="Vista móvil de GLUCOSCAN" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+                    </div>
+                </div>
+            </div>
+            <a href="conocenos.html" class="btn">Conócenos</a>
+        </section>
+    </main>
+
+
+    <footer class="footer" id="contactos">
+        <div class="footer-content">
+            <div class="footer-column footer-brand">
+                <div class="footer-logo">
+                    <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+                    <h3>GLUCOSCAN</h3>
+                </div>
+                <p>Proyecto académico de Taller de Programación Web.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Navegación</h3>
+                <a href="conocenos.html">Conócenos</a>
+                <a href="diabetes.html">Sección Diabetes</a>
+                <a href="reservar.html">Reservar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </div>
+            <div class="footer-column medical-info">
+                <h3>Información Médica</h3>
+                <p>El contenido de este sitio web es educativo e informativo. No sustituye la consulta médica profesional, diagnóstico o tratamiento.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <a href="mailto:contacto@glucoscan.com">✉ contacto@glucoscan.com</a>
+                <a href="contacto.html">☎ +51 (01) 123-4567</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 GLUCOSCAN. Todos los derechos reservados.</div>
+    </footer>
+
+</body>
+<script src="js/script.js"></script>
+<script src="js/efectos.js"></script>
+<script src="js/entrada.js"></script>
+
+</html>

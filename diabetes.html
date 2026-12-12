@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/img/logo-glucoscan.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/efectos.css">
+    <link rel="stylesheet" href="css/entrada.css">
+    <link rel="stylesheet" href="css/interactivo.css">
+    <title>Todo sobre la Diabetes | GLUCOSCAN</title>
+</head>
+
+<body>
+
+    <header class="header" id="inicio">
+        <a class="brand" href="index.html#inicio">
+            <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+            <span>GLUCOSCAN</span>
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav class="navigation">
+            <a href="index.html">Inicio</a>
+            <a href="conocenos.html">Conócenos</a>
+            <a href="diabetes.html">Diabetes</a>
+            <a href="contacto.html">Contactos</a>
+            <a class="btn btn-reservar" href="reservar.html"><i
+                    class="fa-solid fa-calendar-days calendar-icon"></i>Reservar</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <div class="banner-imagen-fondo">
+                <img src="assets/img/banner-diabetes.jpg" alt="Banner de diabetes">
+                <video class="video-fondo" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+                    <source src="assets/video/banner-diabetes.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="banner-content">
+                <h1>Todo sobre la Diabetes</h1>
+                <p>Entender tu cuerpo es el primer paso para proteger tu salud.
+                    Explora información clara, respaldada por especialistas,
+                    para conocer los tipos, síntomas y formas efectivas de prevención.</p>
+                <div class="banner-buttons">
+                    <a href="#tipos" class="btn">Tipo de diabetes</a>
+                    <a href="#recomendaciones" class="btn">Recomendaciones</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="que-es-seccion" id="que-es">
+            <div class="que-es-contenido">
+                <h2>¿Qué es la diabetes?</h2>
+                <p>
+                    La diabetes es una enfermedad crónica que afecta la forma en que
+                    el cuerpo regula la glucosa (azúcar) en la sangre. La detección y
+                    el manejo corresponden a profesionales de salud; esta página no
+                    ofrece diagnóstico ni tratamiento.
+                </p>
+
+                <div class="sabias-card">
+                    <div class="sabias-info">
+                        <span class="sabias-tag">¿Sabías qué?</span>
+                        <h3>Un diagnóstico a tiempo previene complicaciones</h3>
+                        <p>
+                            Mantener un control periódico de tus niveles de glucosa
+                            te permite tomar medidas preventivas antes de que aparezcan
+                            síntomas graves.
+                        </p>
+                    </div>
+                    <a href="#autoevaluacion" class="btn-test">
+                        Hacer test rápido de riesgo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="tipos" id="tipos">
+            <h2>Tipos principales de diabetes</h2>
+            <p class="subtitulo">
+                Aunque todas implican un exceso de glucosa en sangre, las causas y los tratamientos varían
+                significativamente entre cada tipo.
+            </p>
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+
+                        <tr class="tabla-banner">
+                            <th colspan="3">Resumen educativo de los tipos de diabetes (OMS, 2024)</th>
+                        </tr>
+
+                        <tr class="tabla-cabecera">
+                            <th>Tipo</th>
+                            <th>Características generales</th>
+                            <th>Información adicional</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="col-tipo">Tipo 1</td>
+                            <td class="col-texto">El cuerpo produce poca o ninguna insulina.</td>
+                            <td class="col-texto">Puede presentarse a cualquier edad y requiere atención profesional.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="col-tipo">Tipo 2</td>
+                            <td class="col-texto">El cuerpo no utiliza la insulina de forma eficaz. Es la forma más
+                                común.</td>
+                            <td class="col-texto">Algunos casos pueden prevenirse o retrasarse mediante hábitos
+                                saludables.</td>
+                        </tr>
+                        <tr>
+                            <td class="col-tipo">Gestacional</td>
+                            <td class="col-texto">La glucosa aumenta durante el embarazo por encima de valores normales.
+                            </td>
+                            <td class="col-texto">Requiere seguimiento médico durante el embarazo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="flip-titulo">Explora cada tipo</h3>
+            <div class="flip-grid">
+                <div class="flip-card" tabindex="0" role="button" aria-label="Diabetes tipo 1. Activa para ver los detalles">
+                    <div class="flip-inner">
+                        <div class="flip-cara flip-frente">
+                            <i class="fa-solid fa-syringe" aria-hidden="true"></i>
+                            <h4>Tipo 1</h4>
+                            <p>El cuerpo produce poca o ninguna insulina.</p>
+                        </div>
+                        <div class="flip-cara flip-dorso">
+                            <h4>Tipo 1</h4>
+                            <p>Puede presentarse a cualquier edad y requiere atención profesional.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card" tabindex="0" role="button" aria-label="Diabetes tipo 2. Activa para ver los detalles">
+                    <div class="flip-inner">
+                        <div class="flip-cara flip-frente">
+                            <i class="fa-solid fa-apple-whole" aria-hidden="true"></i>
+                            <h4>Tipo 2</h4>
+                            <p>Es la forma más común.</p>
+                        </div>
+                        <div class="flip-cara flip-dorso">
+                            <h4>Tipo 2</h4>
+                            <p>El cuerpo no utiliza la insulina de forma eficaz. Algunos casos pueden prevenirse o retrasarse mediante hábitos saludables.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card" tabindex="0" role="button" aria-label="Diabetes gestacional. Activa para ver los detalles">
+                    <div class="flip-inner">
+                        <div class="flip-cara flip-frente">
+                            <i class="fa-solid fa-person-pregnant" aria-hidden="true"></i>
+                            <h4>Gestacional</h4>
+                            <p>Aparece durante el embarazo.</p>
+                        </div>
+                        <div class="flip-cara flip-dorso">
+                            <h4>Gestacional</h4>
+                            <p>La glucosa aumenta durante el embarazo por encima de valores normales. Requiere seguimiento médico durante el embarazo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="recomendaciones" id="recomendaciones">
+            <h2>Recomendaciones para ti</h2>
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <img src="assets/img/recomendacion1.png" alt="Alimentación saludable">
+                    <div class="tarjeta-contenido">
+                        <p>Mantener una alimentación saludable.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <img src="assets/img/recomendacion2.png" alt="Actividad física">
+                    <div class="tarjeta-contenido">
+                        <p>Realizar actividad física con regularidad.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <img src="assets/img/recomendacion3.png" alt="Peso saludable">
+                    <div class="tarjeta-contenido">
+                        <p>Mantener un peso corporal saludable.</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <img src="assets/img/recomendacion4.png" alt="No consumir tabaco">
+                    <div class="tarjeta-contenido">
+                        <p>Evitar el consumo de tabaco.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="ix" id="glucometro">
+    <span class="eyebrow">Tecnología</span>
+    <h2>Conoce tu glucómetro</h2>
+    <p class="sub">Gíralo, desármalo y simula una medición paso a paso.</p>
+    <div class="g-wrap">
+        <div class="stage" id="escena" aria-label="Glucómetro en 3D: arrastra para girar y usa la rueda para acercar">
+            <div id="etiquetas"></div>
+            <span class="hint">Arrastra para girar · rueda o pellizco para acercar</span>
+        </div>
+        <aside class="g-panel">
+            <div class="chips" id="g-partes"></div>
+            <div class="g-info" id="g-info" aria-live="polite"></div>
+            <label>Vista explosionada <input type="range" id="g-explota" min="0" max="100" value="0"></label>
+            <label>Glucosa de ejemplo: <b id="g-val">92</b> mg/dL <input type="range" id="g-gluc" min="40" max="300" value="92"></label>
+            <div class="chips" id="g-presets"></div>
+            <div class="acciones">
+                <button type="button" id="btn-sim">Simular medición</button>
+                <button type="button" class="sec" id="g-cam">Reiniciar cámara</button>
+                <button type="button" class="sec" id="g-lab">Etiquetas</button>
+            </div>
+            <div class="g-estado" id="g-estado" aria-live="polite">Lectura simulada con fines educativos; no es una medición real.</div>
+        </aside>
+    </div>
+</section>
+
+<section class="ix" id="plato-seccion">
+    <span class="eyebrow">Nutrición</span>
+    <h2>Arma tu plato saludable</h2>
+    <p class="sub">Elige o arrastra alimentos y observa el impacto estimado en tu glucosa.</p>
+    <div class="panel plato-panel">
+        <div>
+            <div class="chips" id="comidas-tipo"></div>
+            <div class="despensa" id="alimentos"></div>
+        </div>
+        <svg id="plato" viewBox="0 0 320 320" role="img" aria-label="Plato dividido en verduras, proteínas y carbohidratos">
+            <defs><radialGradient id="pg" cx="45%" cy="40%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e9f0f2"/></radialGradient></defs>
+            <circle cx="160" cy="160" r="156" fill="#dfe8ea"/><circle cx="160" cy="160" r="144" fill="url(#pg)"/>
+            <path d="M156 28A132 132 0 0 0 156 292Z" fill="#e3f4e4"/>
+            <path d="M164 28A132 132 0 0 1 292 156H164Z" fill="#fde8e0"/>
+            <path d="M164 164H292A132 132 0 0 1 164 292Z" fill="#fdf1d3"/>
+            <g class="rotulo"><text x="86" y="58">Verduras ½</text><text x="228" y="58">Proteína ¼</text><text x="228" y="278">Carbohidrato ¼</text></g>
+            <g id="servido"></g>
+        </svg>
+        <div class="resultado">
+            <div class="anillo" id="anillo"><b id="puntos">0%</b></div>
+            <div class="medidor"><span>Impacto en glucosa: <b id="impacto">—</b></span><i><u id="barra-imp"></u></i></div>
+            <div class="nutri" id="nutri"></div>
+            <p id="msg-plato" aria-live="polite"></p>
+            <div class="acciones"><button type="button" id="sugerido">Plato sugerido</button><button type="button" class="sec" id="vaciar">Reiniciar</button></div>
+        </div>
+    </div>
+</section>
+
+<section class="ix" id="cuerpo">
+    <span class="eyebrow">Prevención</span>
+    <h2>¿Cómo puede afectar la diabetes a tu cuerpo?</h2>
+    <p class="sub">Mueve el control de glucosa y mira cómo cambian los órganos.</p>
+    <div class="panel cuerpo">
+        <svg id="svg-cuerpo" viewBox="0 0 200 420" role="group" aria-label="Cuerpo humano con órganos seleccionables">
+            <defs><linearGradient id="gp" x1="0" x2="1"><stop offset="0" stop-color="#e4f2f1"/><stop offset="1" stop-color="#b9dad7"/></linearGradient></defs>
+            <path class="piel" d="M100 10c20 0 29 15 29 33 0 15-7 27-17 33v10c8 8 30 7 40 20 8 12 9 35 14 60l14 70c3 14-11 18-15 5l-22-72-8-30c-3 25-8 40-6 55 4 15 9 25 8 45l-8 70-5 62c-1 9 3 14 13 22 6 8-3 11-14 10-14 0-18-4-17-13l-2-75-4-75-4 75-2 75c1 9-3 13-17 13-11 1-20-2-14-10 10-8 14-13 13-22l-5-62-8-70c-1-20 4-30 8-45 2-15-3-30-6-55l-8 30-22 72c-4 13-18 9-15-5l14-70c5-25 6-48 14-60 10-13 32-12 40-20V76C78 70 71 58 71 43c0-18 9-33 29-33Z"/>
+            <g class="organo" data-o="ojos"><path d="M78 42q9-9 17 0-8 9-17 0ZM105 42q9-9 17 0-8 9-17 0Z"/></g>
+            <g class="organo" data-o="corazon"><path d="M109 143c-22-13-17-32-4-29 3 1 4 3 4 5 1-5 14-9 17 2 2 9-6 16-17 22Z"/></g>
+            <g class="organo" data-o="pancreas"><path d="M80 156q18-10 42-3 8 3 5 9-21 7-44 4-6-3-3-10Z"/></g>
+            <g class="organo" data-o="rinones"><path d="M84 172c-14-2-15 30 0 28 8-2 1-9 1-14s7-13-1-14ZM116 172c14-2 15 30 0 28-8-2-1-9-1-14s-7-13 1-14Z"/></g>
+            <g class="organo" data-o="pies"><ellipse cx="75" cy="401" rx="14" ry="8"/><ellipse cx="125" cy="401" rx="14" ry="8"/></g>
+        </svg>
+        <div class="info">
+            <label class="control">Control de glucosa: <b id="c-estado">Bueno</b>
+                <input type="range" id="c-riesgo" min="0" max="100" value="10" aria-label="Nivel de control de glucosa"></label>
+            <div class="chips" id="tabs"></div>
+            <div class="ficha" id="ficha" aria-live="polite"></div>
+            <p class="nota">Información educativa. No reemplaza una consulta médica.</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+        <section class="videos">
+            <div class="videos-wrapper">
+                <h2>Videos informativos</h2>
+                <div class="videos-container">
+                    <div class="video" data-video-id="10SjTF2Dp1E" data-clip="">
+                        <a class="video-respaldo" href="https://www.youtube.com/watch?v=10SjTF2Dp1E" target="_blank" rel="noopener noreferrer"
+                            style="background-image:url(https://i.ytimg.com/vi/10SjTF2Dp1E/hqdefault.jpg)"
+                            aria-label="Ver video informativo sobre diabetes en YouTube">
+                            <span class="video-play" aria-hidden="true">▶</span>
+                            <span class="video-texto">Pasa el mouse para ver una vista previa</span>
+                        </a>
+                    </div>
+                    <div class="video" data-video-id="ppFR2xxBNqA" data-clip="">
+                        <a class="video-respaldo" href="https://www.youtube.com/watch?v=ppFR2xxBNqA" target="_blank" rel="noopener noreferrer"
+                            style="background-image:url(https://i.ytimg.com/vi/ppFR2xxBNqA/hqdefault.jpg)"
+                            aria-label="Ver video informativo sobre diabetes en YouTube">
+                            <span class="video-play" aria-hidden="true">▶</span>
+                            <span class="video-texto">Pasa el mouse para ver una vista previa</span>
+                        </a>
+                    </div>
+                    <div class="video" data-video-id="A6LZijdsGu0" data-clip="">
+                        <a class="video-respaldo" href="https://www.youtube.com/watch?v=A6LZijdsGu0" target="_blank" rel="noopener noreferrer"
+                            style="background-image:url(https://i.ytimg.com/vi/A6LZijdsGu0/hqdefault.jpg)"
+                            aria-label="Ver video informativo sobre diabetes en YouTube">
+                            <span class="video-play" aria-hidden="true">▶</span>
+                            <span class="video-texto">Pasa el mouse para ver una vista previa</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="autoevaluacion" id="autoevaluacion">
+            <div class="formulario">
+                <h2>Autoevaluación rápida de riesgo</h2>
+                <form id="formRiesgo">
+                    <div class="pregunta">
+                        <p>1. ¿Realizas actividad física por lo menos 3 o 4 veces a la semana?</p>
+                        <label><input type="radio" name="pregunta1" value="si" required> Sí</label>
+                        <label><input type="radio" name="pregunta1" value="no"> No</label>
+                    </div>
+                    <div class="pregunta">
+                        <p>2. ¿Tienes antecedentes familiares con diabetes?</p>
+                        <label><input type="radio" name="pregunta2" value="si" required> Sí</label>
+                        <label><input type="radio" name="pregunta2" value="no"> No</label>
+                    </div>
+                    <div class="pregunta">
+                        <p>3. ¿Consumes bebidas azucaradas con frecuencia?</p>
+                        <label><input type="radio" name="pregunta3" value="si" required> Sí</label>
+                        <label><input type="radio" name="pregunta3" value="no"> No</label>
+                    </div>
+                    <button type="submit" class="btn-resultado">Ver resultado</button>
+                </form>
+                <div id="resultado" class="resultado" aria-live="polite"></div>
+                <p class="aclaracion">
+                    Esta autoevaluación es únicamente orientativa y no permite diagnosticar diabetes. Consulta con un
+                    profesional de salud.
+                </p>
+            </div>
+        </section>
+
+        <section class="fuentes">
+            <h2>Fuentes Consultadas</h2>
+            <div class="fuentes-container">
+                <a href="https://www.who.int/es/news-room/fact-sheets/detail/diabetes" target="_blank"
+                    rel="noopener noreferrer">
+                    <img src="assets/img/fuente1.png" alt="Organización Mundial de la Salud">
+                </a>
+                <a href="https://diabetes.org/" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/img/fuente2.png" alt="American Diabetes Association">
+                </a>
+                <a href="https://idf.org/" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/img/fuente3.png" alt="International Diabetes Federation">
+                </a>
+                <a href="https://www.gob.pe/15369-que-es-la-diabetes" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/img/fuente4.png" alt="Gobierno del Perú">
+                </a>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer" id="contactos">
+        <div class="footer-content">
+            <div class="footer-column footer-brand">
+                <div class="footer-logo">
+                    <img src="assets/img/logo-glucoscan.png" alt="Logo de GLUCOSCAN">
+                    <h3>GLUCOSCAN</h3>
+                </div>
+                <p>Proyecto académico de Taller de Programación Web.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Navegación</h3>
+                <a href="conocenos.html">Conócenos</a>
+                <a href="diabetes.html">Sección Diabetes</a>
+                <a href="reservar.html">Reservar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </div>
+            <div class="footer-column medical-info">
+                <h3>Información Médica</h3>
+                <p>El contenido de este sitio web es educativo e informativo. No sustituye la consulta médica profesional, diagnóstico o tratamiento.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <a href="mailto:contacto@glucoscan.com">✉ contacto@glucoscan.com</a>
+                <a href="contacto.html">☎ +51 (01) 123-4567</a>
+            </div>
+        </div>
+        <div class="copyright">© 2026 GLUCOSCAN. Todos los derechos reservados.</div>
+    </footer>
+
+</body>
+<script src="js/script.js"></script>
+<script src="js/efectos.js"></script>
+<script src="js/entrada.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="js/interactivo.js"></script>
+
+</html>

@@ -1,0 +1,60 @@
+.ix{padding:64px 20px;max-width:1180px;margin:auto;text-align:center;color:#073b4c}
+.eyebrow{color:#0f766e;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.sub{color:#52656b;margin-bottom:26px}
+.ix button{font:inherit;cursor:pointer;border:0;border-radius:30px;padding:10px 20px;background:#0f766e;color:#fff;transition:.2s}
+.ix button:hover{background:#0b625c;transform:translateY(-2px)}
+.ix button.sec,.chips button{background:#e1f0ef;color:#073b4c}
+.ix button.sec:hover,.chips button:hover{background:#cfe7e5}
+.chips button.activo{background:#0f766e;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.chips button{padding:7px 14px;font-size:14px}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+.panel,.g-panel{background:linear-gradient(145deg,#fff,#eef8f7);border-radius:28px;padding:28px;box-shadow:0 20px 50px #073b4c1f}
+.ix input[type=range]{width:100%;accent-color:#0f766e}
+.ix label{display:block;text-align:left;font-size:14px;margin:12px 0}
+/* glucómetro */
+.g-wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}
+.stage{position:relative;height:560px;border-radius:28px;overflow:hidden;background:radial-gradient(circle at 50% 30%,#1b6f7a,#06232c 70%);cursor:grab;touch-action:pan-y}
+.stage canvas{display:block}
+.hint{position:absolute;bottom:12px;left:0;right:0;font-size:12px;color:#cfe8e6;pointer-events:none}
+#etiquetas button{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;padding:0;border-radius:50%;background:#14b8a6;box-shadow:0 0 0 6px #14b8a655;animation:pulso 1.8s infinite}
+#etiquetas button.oculto{display:none}
+#etiquetas button.activo{background:#f59e0b}
+@keyframes pulso{50%{box-shadow:0 0 0 12px #14b8a600}}
+.g-panel{text-align:left}
+.g-info{background:#fff;border-radius:16px;padding:14px 16px;min-height:110px;font-size:15px}
+.g-info h3{margin:0 0 6px;color:#0f766e}
+.g-estado{margin-top:10px;padding:10px 14px;border-radius:14px;background:#f1f5f5;font-size:14px;border-left:5px solid #14b8a6}
+/* plato */
+.plato-panel{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:24px;align-items:center}
+.despensa{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ix .despensa button{background:#fff;color:#073b4c;border-radius:16px;padding:8px 2px;font-size:12px;box-shadow:0 3px 10px #073b4c1a}
+.despensa b{display:block;font-size:34px;font-weight:400;line-height:1.1}
+#plato{width:100%;filter:drop-shadow(0 16px 20px #073b4c40)}
+.rotulo{font-size:12px;font-weight:700;text-anchor:middle;fill:#073b4c}
+.comida{cursor:pointer;font-size:58px;text-anchor:middle;dominant-baseline:central;filter:drop-shadow(0 6px 4px #0004);animation:caer .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes caer{from{opacity:0;translate:0 -40px}}
+.anillo{--p:0;width:120px;height:120px;margin:auto;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#fff 58%,transparent 60%),conic-gradient(#14b8a6 calc(var(--p)*1%),#dbe7e9 0);font-size:26px;transition:.4s}
+.medidor{margin:14px 0;font-size:14px}
+.medidor i{display:block;height:10px;border-radius:9px;background:#dbe7e9;margin-top:6px;overflow:hidden}
+.medidor u{display:block;height:100%;width:0;background:linear-gradient(90deg,#22c55e,#f59e0b,#ef4444);background-size:300px 100%;transition:.5s}
+.nutri{display:grid;gap:5px;font-size:12px;text-align:left}
+.nutri div{display:grid;grid-template-columns:70px 1fr;align-items:center;gap:6px}
+.nutri i{height:7px;border-radius:7px;background:#dbe7e9;overflow:hidden}.nutri u{display:block;height:100%;background:#0f766e;transition:.4s}
+.resultado p{min-height:3em;font-size:14px;color:#073b4c!important}.resultado b{color:#073b4c!important}
+/* cuerpo */
+.cuerpo{display:grid;grid-template-columns:1fr 1.5fr;gap:28px;align-items:center}
+.cuerpo>svg{width:100%;max-width:250px;margin:auto;filter:drop-shadow(0 14px 16px #073b4c30)}
+.piel{fill:url(#gp);stroke:#8fc5c1;stroke-width:2}
+.organo{cursor:pointer;animation:latido var(--lat,1.6s) infinite;transform-box:fill-box;transform-origin:center;transition:fill .5s}
+.organo.activo{stroke:#073b4c;stroke-width:2}
+@keyframes latido{50%{scale:1.15;filter:drop-shadow(0 0 7px currentColor)}}
+.info{text-align:left}.control{font-weight:600}
+.ficha{background:#fff;border-radius:18px;padding:22px;margin:10px 0;box-shadow:0 8px 24px #073b4c14;animation:caer .4s}
+.ficha .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ficha h3{margin:0 0 6px}.ficha h4{color:#0f766e;margin:12px 0 6px}.ficha ul{padding-left:18px}
+.riesgo-barra{height:10px;border-radius:9px;background:#dbe7e9;overflow:hidden;margin:8px 0}.riesgo-barra u{display:block;height:100%;transition:.5s}
+.nota{font-size:12px;color:#52656b}
+@media(max-width:900px){.g-wrap,.plato-panel,.cuerpo,.ficha .cols{grid-template-columns:1fr}.stage{height:420px}.panel{padding:18px}}
+@media(prefers-reduced-motion:reduce){.organo,.comida,.ficha,#etiquetas button{animation:none}}
+.medidor,.medidor span,.nutri,.nutri div,.g-panel,.g-panel label,.control{color:#073b4c!important}
